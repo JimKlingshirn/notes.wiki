@@ -21,3 +21,9 @@ https://arxiv.org/pdf/1704.02157.pdf   Github https://github.com/danxuhk/Continu
 Depth from time-of-flight of a light signal between the camera and the subject for each point of the image.  https://www.youtube.com/watch?v=F8dlTD1I20M
 
 Multi-View Supervision for Single-View Reconstruction via Differentiable Ray Consistency. Generating a 3D model (plane, car) from a 2D image.  https://arxiv.org/abs/1704.06254 https://github.com/shubhtuls/drc
+
+Deep Video Deblurring (adobe) One second per frame. videos: https://www.cs.ubc.ca/˜shuochsu/deepvideodeblurring/videos.zip
+
+Dynamic Scene Deblurring: https://arxiv.org/pdf/1612.02177.pdf
+
+Diversified Texture Synthesis With Feed-Forward Networks ( adobe) : https://arxiv.org/pdf/1703.01664.pdf
