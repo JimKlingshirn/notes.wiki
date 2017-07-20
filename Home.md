@@ -1,8 +1,20 @@
-Super Resolution
 
 Twitter Paper on SuperRes GAN: https://arxiv.org/pdf/1609.04802.pdf
+Adversarial generation of superRes faces. https://github.com/david-gpu/srez
 
-Adversarial generation of superRes faces.
-https://github.com/david-gpu/srez
+Unsupervised Pixel–Level Domain Adaptation with Generative Adversarial Networks, generating RGBD images https://arxiv.org/pdf/1612.05424.pdf
 
+Dynamic Edge-Conditioned Filters in Convolutional
+Neural Networks on Graphs Classifying Graphs _for example point clouds_: 
+
+Borrowing Treasures from the Wealthy: Deep Transfer Learning through Selective Joint Fine-tuning:
+Code: https://github.com/ZYYSzj/Selective-Joint-Fine-tuning
+
+The More You Know: Using Knowledge Graphs for Image Classification
+ (a) the introduction of the GSNN as a way of incorporating potentially large knowledge graphs into an end-to-end learning system that is computationally feasible for large graphs; (b) a framework for using noisy knowledge graphs for image classification; and (c) the ability to explain our image classifications by using the propagation model.
+
+CATS: A Color and Thermal Stereo Benchmark, 
+
+Depth estimation from a single still image.  
+https://arxiv.org/pdf/1704.02157.pdf   Github https://github.com/danxuhk/ContinuousCRF-CNN
 
