@@ -27,3 +27,6 @@ Deep Video Deblurring (adobe) One second per frame. videos: https://www.cs.ubc.c
 Dynamic Scene Deblurring: https://arxiv.org/pdf/1612.02177.pdf
 
 Diversified Texture Synthesis With Feed-Forward Networks ( adobe) : https://arxiv.org/pdf/1703.01664.pdf
+
+Deeply Aggregated Alternating Minimization for Image Restoration.
+Single image denoising, RGB-NIR restoration, and depth super-resolution. https://arxiv.org/pdf/1612.06508.pdf
