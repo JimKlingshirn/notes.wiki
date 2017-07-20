@@ -18,3 +18,6 @@ CATS: A Color and Thermal Stereo Benchmark,
 Depth estimation from a single still image.  
 https://arxiv.org/pdf/1704.02157.pdf   Github https://github.com/danxuhk/ContinuousCRF-CNN
 
+Depth from time-of-flight of a light signal between the camera and the subject for each point of the image.  https://www.youtube.com/watch?v=F8dlTD1I20M
+
+Multi-View Supervision for Single-View Reconstruction via Differentiable Ray Consistency. Generating a 3D model (plane, car) from a 2D image.  https://arxiv.org/abs/1704.06254 https://github.com/shubhtuls/drc
