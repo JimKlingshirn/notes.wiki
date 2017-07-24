@@ -1,6 +1,14 @@
+connect vison depth and touch
+
+polygon rnn uses VGG and then an LSTM to generate polygons 
+
 https://github.com/CSAILVision/NetDissect
 
 https://github.com/rkwitt/GuidedAugmentation
+
+look closer to see better recurrent attention network, attention proposal network feeds identical cnn for second scale with different params.  Then a third scale.
+
+Microsoft flower App!
 
 Twitter Paper on SuperRes GAN: https://arxiv.org/pdf/1609.04802.pdf
 Adversarial generation of superRes faces. https://github.com/david-gpu/srez
