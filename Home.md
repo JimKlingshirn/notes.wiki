@@ -1,3 +1,11 @@
+Ubernet: Training a Universal Convolutional Neural Network for Low-, Mid-, and High-Level Vision Using Diverse Datasets and Limited Memory
+
+Geometric Deep Learning on Graphs and Manifolds Using Mixture Model CNNs  graph such as social network.  convolution doesnt work. use spectral approach
+
+Generalized Deep Image to Image Regression (code https://github.com/venkai/RBDN)
+
+Hallucinating Very Low-Resolution Unaligned and Noisy Face Images by Transformative Discriminative Autoencoders (with code somewhere) 
+
 connect vison depth and touch
 
 polygon rnn uses VGG and then an LSTM to generate polygons 
