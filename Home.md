@@ -1,3 +1,5 @@
+Raquel Urtasun, Instance Segmentation. watershed, compositional deep grouping (sequential grouping networks) iccv17, annotating instances poly-rnn
+
 Ubernet: Training a Universal Convolutional Neural Network for Low-, Mid-, and High-Level Vision Using Diverse Datasets and Limited Memory
 
 Geometric Deep Learning on Graphs and Manifolds Using Mixture Model CNNs  graph such as social network.  convolution doesnt work. use spectral approach
