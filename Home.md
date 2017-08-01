@@ -1,3 +1,40 @@
+Image To Image Translation with Conditional Adversarial Nets
+https://arxiv.org/pdf/1611.07004.pdf
+https://github.com/phillipi/pix2pix
+
+Learning Features by Watching Objects Move
+https://people.eecs.berkeley.edu/~pathak/unsupervised_video/
+
+Semi-Supervised Deep Learning for Monocular Depth Map Prediction
+https://arxiv.org/pdf/1702.02706.pdf
+
+Video Propagation Networks
+https://arxiv.org/pdf/1612.05478.pdf
+
+Learning Cross Modal Deep Representations for Robust Pedestrian Detection   Dan Xu
+https://arxiv.org/pdf/1704.02431.pdf
+
+Multi-Scale Continuous CRFs as Sequential Deep Networks for Monocular Depth Estimation Dan Xu
+https://arxiv.org/pdf/1704.02157v1.pdf
+
+End to End training of Hybrid CNN-CRF Models for Stereo
+https://arxiv.org/pdf/1611.10229.pdf
+https://github.com/VLOGroup
+
+Dilated Residual Networks
+https://arxiv.org/pdf/1705.09914v1.pdf
+
+Stacked Generative Adversarial Networks
+https://github.com/hanzhanggit/StackGAN
+https://arxiv.org/pdf/1612.03242v1.pdf
+
+Optical Flow Estimation spynet
+spynet.is.tue.mpg.de
+
+Deep Laplacian Network for fast and accurate superResolution
+https://arxiv.org/pdf/1704.03915.pdf
+http://vllab1.ucmerced.edu/~wlai24/LapSRN/
+
 Look into Person: Self-supervised Structure-sensitive Learning and A New Benchmark for Human Parsing
 https://arxiv.org/pdf/1703.05446v2.pdf
 
