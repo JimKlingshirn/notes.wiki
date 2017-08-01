@@ -1,3 +1,6 @@
+Look into Person: Self-supervised Structure-sensitive Learning and A New Benchmark for Human Parsing
+https://arxiv.org/pdf/1703.05446v2.pdf
+
 Unsupervised Learning of Depth and Ego-Motion from Video  https://people.eecs.berkeley.edu/~tinghuiz/projects/SfMLearner/cvpr17_sfm_final.pdf
 https://people.eecs.berkeley.edu/~tinghuiz/projects/SfMLearner/
 
