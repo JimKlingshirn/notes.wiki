@@ -9,6 +9,9 @@ https://arxiv.org/abs/1609.02132
 
 Geometric Deep Learning on Graphs and Manifolds Using Mixture Model CNNs  graph such as social network.  convolution doesnt work. use spectral approach
 
+Densenet: Densely Connected Convolutional Networks
+https://arxiv.org/pdf/1608.06993.pdf
+
 Generalized Deep Image to Image Regression (code https://github.com/venkai/RBDN)
 
 Hallucinating Very Low-Resolution Unaligned and Noisy Face Images by Transformative Discriminative Autoencoders (with code somewhere) 
