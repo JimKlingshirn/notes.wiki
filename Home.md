@@ -97,7 +97,9 @@ Depth from time-of-flight of a light signal between the camera and the subject f
 
 Multi-View Supervision for Single-View Reconstruction via Differentiable Ray Consistency. Generating a 3D model (plane, car) from a 2D image.  https://arxiv.org/abs/1704.06254 https://github.com/shubhtuls/drc
 
-Deep Video Deblurring (adobe) One second per frame. videos: https://www.cs.ubc.ca/˜shuochsu/deepvideodeblurring/videos.zip
+Deep Video Deblurring (adobe) One second per frame. 
+https://arxiv.org/pdf/1611.08387.pdf
+videos: https://www.cs.ubc.ca/˜shuochsu/deepvideodeblurring/videos.zip
 
 Dynamic Scene Deblurring: https://arxiv.org/pdf/1612.02177.pdf
 
