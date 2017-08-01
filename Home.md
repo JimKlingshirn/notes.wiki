@@ -8,6 +8,10 @@ https://people.eecs.berkeley.edu/~pathak/unsupervised_video/
 Semi-Supervised Deep Learning for Monocular Depth Map Prediction
 https://arxiv.org/pdf/1702.02706.pdf
 
+Unsupervised Monocular Depth Estimation With Left-Right Consistency
+http://visual.cs.ucl.ac.uk/pubs/monoDepth/monoDepth.pdf
+https://github.com/mrharicot/monodepth
+
 Video Propagation Networks
 https://arxiv.org/pdf/1612.05478.pdf
 
@@ -99,11 +103,15 @@ Multi-View Supervision for Single-View Reconstruction via Differentiable Ray Con
 
 Deep Video Deblurring (adobe) One second per frame. 
 https://arxiv.org/pdf/1611.08387.pdf
-videos: https://www.cs.ubc.ca/˜shuochsu/deepvideodeblurring/videos.zip
+https://www.cs.ubc.ca/˜shuochsu/deepvideodeblurring/videos.zip
 
 Dynamic Scene Deblurring: https://arxiv.org/pdf/1612.02177.pdf
 
-Diversified Texture Synthesis With Feed-Forward Networks ( adobe) : https://arxiv.org/pdf/1703.01664.pdf
+CNN-SLAM: Real-Time Dense Monocular SLAM With Learned Depth Prediction
+https://arxiv.org/pdf/1704.03489.pdf
+
+Diversified Texture Synthesis With Feed-Forward Networks ( adobe) : 
+https://arxiv.org/pdf/1703.01664.pdf
 
 Deeply Aggregated Alternating Minimization for Image Restoration.
 Single image denoising, RGB-NIR restoration, and depth super-resolution. https://arxiv.org/pdf/1612.06508.pdf
