@@ -6,6 +6,7 @@ https://arxiv.org/abs/1611.08303
 
 Ubernet: Training a Universal Convolutional Neural Network for Low-, Mid-, and High-Level Vision Using Diverse Datasets and Limited Memory
 https://arxiv.org/abs/1609.02132
+https://arxiv.org/pdf/1609.02132.pdf
 
 Geometric Deep Learning on Graphs and Manifolds Using Mixture Model CNNs  graph such as social network.  convolution doesnt work. use spectral approach
 
