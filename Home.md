@@ -1,3 +1,6 @@
+Unsupervised Learning of Depth and Ego-Motion from Video  https://people.eecs.berkeley.edu/~tinghuiz/projects/SfMLearner/cvpr17_sfm_final.pdf
+https://people.eecs.berkeley.edu/~tinghuiz/projects/SfMLearner/
+
 Raquel Urtasun, Instance Segmentation. watershed, compositional deep grouping (sequential grouping networks) iccv17, annotating instances poly-rnn
 
 Ubernet: Training a Universal Convolutional Neural Network for Low-, Mid-, and High-Level Vision Using Diverse Datasets and Limited Memory
