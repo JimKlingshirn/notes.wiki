@@ -4,3 +4,6 @@ Speckle http://openaccess.thecvf.com/content_cvpr_2017/papers/Zhu_A_Non-Local_Lo
 
 Image Restoration using Autoencoding Priors
 https://arxiv.org/pdf/1703.09964.pdf
+
+Learning Pixel-Distribution Prior with Wider Convolution for Image Denoising
+https://arxiv.org/pdf/1707.09135v1.pdf
