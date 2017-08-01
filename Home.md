@@ -1,3 +1,6 @@
+Monocular Depth
+https://www.youtube.com/watch?v=v8cpDQ22bSg
+
 Image To Image Translation with Conditional Adversarial Nets
 https://arxiv.org/pdf/1611.07004.pdf
 https://github.com/phillipi/pix2pix
